@@ -5,6 +5,6 @@ noise
 
 |---------+--------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/random-noise.git |
-| commit  | 1be9bbf                                          |
+| commit  | 73dc483                                          |
 | systems | random-noise                                     |
 |---------+--------------------------------------------------| 
